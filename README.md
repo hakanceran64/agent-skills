@@ -294,3 +294,24 @@ See [docs/skill-anatomy.md](docs/skill-anatomy.md) for the format specification 
 ## License
 
 MIT - use these skills in your projects, teams, and tools.
+
+## 📊 Kod İstatistikleri
+
+<!-- ceran-loc:start -->
+> Kaynak: `ceran-loc v1.3.0` · git (.gitignore uygulandı) · 2026-08-23
+> Hariç: ceran-loc
+
+| Dosya | Kod | Yorum | Boş | Toplam |
+|---:|---:|---:|---:|---:|
+| 72 | **7.925** | 160 | 2.714 | 10.799 |
+
+| Uzantı | Kod | Yorum | Boş | Dosya | Pay |
+|---|---:|---:|---:|---:|---:|
+| `.md` | 7.112 | 21 | 2.539 | 53 | %89 |
+| `.sh` | 585 | 129 | 115 | 6 | %7 |
+| `.toml` | 122 | 10 | 46 | 7 | %1 |
+| `.json` | 51 | 0 | 0 | 3 | %0 |
+| `.yml` | 31 | 0 | 10 | 1 | %0 |
+| `(uzantısız)` | 17 | 0 | 4 | 1 | %0 |
+| `.gitignore` | 7 | 0 | 0 | 1 | %0 |
+<!-- ceran-loc:end -->
